@@ -1,22 +1,353 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>The Kitchen Journal | Jakaden Young</title>
+    <meta name="description" content="Explore Jakaden Young's personal cooking portfolio, featuring homemade meals, desserts, food photography and culinary creativity.">
+    <meta name="author" content="Jakaden Young">
+    <meta name="theme-color" content="#29251f">
+
+    <meta property="og:title" content="The Kitchen Journal | Jakaden Young">
+    <meta property="og:description" content="A personal collection of homemade food, creativity, and moments from the kitchen.">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <header>
 
+<body>
+
+    <!-- Navigation and website structure developed with ChatGPT assistance. -->
+
+    <header class="site-header">
+        <a href="#home" class="logo">THE KITCHEN <span>JOURNAL.</span></a>
+
+        <nav class="navigation" aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#collection">Lookbook</a>
+            <a href="#process">My Approach</a>
+            <a href="#contact" class="nav-cta">Contact ↗</a>
+        </nav>
     </header>
+
     <main>
-        <section></section>
-        <section></section>
-        <section></section>
-        <section></section>
-        <section></section>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <p class="eyebrow">A PERSONAL COOKING PORTFOLIO · EST. 2026</p>
+
+                <h1>
+                    Good food.<br>
+                    <em>Good company.</em><br>
+                    Always homemade.
+                </h1>
+
+                <p class="hero-description">
+                    A little space dedicated to the meals I create,
+                    the things I bake, and everything in between.
+                    Welcome to my kitchen.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#collection" class="button button-primary">
+                        Explore the collection →
+                    </a>
+
+                    <a href="#about" class="text-link">Get to know me</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="images/creamy-chicken-mushroom-dinner.jpg"
+                    alt="Homemade chicken dinner with creamy mushroom sauce"
+                    fetchpriority="high"
+                >
+                <span class="image-note">Made from my kitchen.</span>
+            </div>
+
+            <div class="hero-bottom">
+                <span>COOKED WITH CREATIVITY</span>
+                <span>SCROLL TO EXPLORE ↓</span>
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+
+        <section class="about section-padding" id="about">
+
+            <div class="section-heading">
+                <p class="eyebrow">01 / A LITTLE INTRODUCTION</p>
+                <h2>More than just <em>a meal.</em></h2>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-image">
+                    <img
+                        src="images/home-baking-process.jpg"
+                        alt="Homemade brownie preparation in the kitchen"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="about-text">
+                    <p class="large-copy">Welcome to my corner of the kitchen.</p>
+
+                    <p>
+                        I'm Jakaden Young. Cooking has become one of
+                        my favorite ways to be creative. Whether I'm
+                        putting together a full dinner, experimenting
+                        with something sweet, or preparing meals
+                        for the week, there's always something new
+                        happening.
+                    </p>
+
+                    <p>
+                        This portfolio is a collection of those
+                        moments. Not everything has to be perfect
+                        to be worth sharing. Sometimes the best
+                        part is simply making something yourself.
+                    </p>
+
+                    <a href="#collection" class="text-link">
+                        Take a look around →
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- LOOKBOOK / FOOD COLLECTION -->
+
+        <section class="collection section-padding" id="collection">
+
+            <div class="section-heading">
+                <p class="eyebrow">02 / THE COLLECTION</p>
+                <h2>A taste of <em>what I make.</em></h2>
+
+                <p class="section-intro">
+                    From homemade comfort food to something sweet
+                    after dinner, here's a look at what's been
+                    coming out of my kitchen.
+                </p>
+            </div>
+
+            <div class="food-grid">
+
+                <article class="food-card food-card-large">
+                    <div class="food-image">
+                        <img src="images/creamy-chicken-pasta-skillet.jpg"
+                             alt="Creamy homemade chicken pasta in a skillet"
+                             loading="lazy">
+                    </div>
+                    <div class="food-info">
+                        <span>01 / SAVORY</span>
+                        <h3>Comfort on a Plate</h3>
+                        <p>Homemade meals that make staying in worthwhile.</p>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <div class="food-image">
+                        <img src="images/homemade-chocolate-brownies.jpg"
+                             alt="Freshly baked chocolate brownies"
+                             loading="lazy">
+                    </div>
+                    <div class="food-info">
+                        <span>02 / BAKING</span>
+                        <h3>Something Sweet</h3>
+                        <p>A little chocolate makes everything better.</p>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <div class="food-image">
+                        <img src="images/strawberry-dessert-cups.jpg"
+                             alt="Strawberry dessert cups"
+                             loading="lazy">
+                    </div>
+                    <div class="food-info">
+                        <span>03 / DESSERT</span>
+                        <h3>The Sweet Finish</h3>
+                        <p>Small desserts with plenty of personality.</p>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <div class="food-image">
+                        <img src="images/beef-and-rice-meal-prep.jpg"
+                             alt="Beef and rice meal preparation"
+                             loading="lazy">
+                    </div>
+                    <div class="food-info">
+                        <span>04 / MEAL PREP</span>
+                        <h3>Made for the Week</h3>
+                        <p>Getting ahead without giving up a good meal.</p>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <div class="food-image">
+                        <img src="images/chicken-rice-platter.jpg"
+                             alt="Chicken and rice platter"
+                             loading="lazy">
+                    </div>
+                    <div class="food-info">
+                        <span>05 / PLATING</span>
+                        <h3>A Little Personality</h3>
+                        <p>Good food deserves a little presentation.</p>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <div class="food-image">
+                        <img src="images/steak-potatoes-green-beans.jpg"
+                             alt="Steak with potatoes and green beans"
+                             loading="lazy">
+                    </div>
+                    <div class="food-info">
+                        <span>06 / HOMEMADE</span>
+                        <h3>Simple and Satisfying</h3>
+                        <p>A classic combination that speaks for itself.</p>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <div class="food-image">
+                        <img src="images/restaurant-chicken-alfredo.jpg"
+                             alt="Chicken Alfredo pasta served at a restaurant"
+                             loading="lazy">
+                    </div>
+                    <div class="food-info">
+                        <span>07 / FOOD INSPIRATION</span>
+                        <h3>Outside the Kitchen</h3>
+                        <p>Finding inspiration in the meals I experience.</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CREATIVE PROCESS -->
+
+        <section class="process section-padding" id="process">
+
+            <div class="process-content">
+                <p class="eyebrow">03 / THE PROCESS</p>
+
+                <h2>
+                    A little creativity<br>
+                    goes a <em>long way.</em>
+                </h2>
+
+                <p>
+                    Every dish starts somewhere. Sometimes there's
+                    a plan, sometimes I'm just working with what's
+                    in the kitchen. Either way, I enjoy the process
+                    just as much as the finished plate.
+                </p>
+
+                <p>
+                    Experimenting, learning, and finding new ways
+                    to bring food together is what keeps me coming
+                    back for more.
+                </p>
+
+                <a href="#contact" class="button button-light">
+                    Let's connect →
+                </a>
+            </div>
+
+            <div class="process-image">
+                <img
+                    src="images/home-baking-process.jpg"
+                    alt="Preparing homemade brownie batter"
+                    loading="lazy"
+                >
+            </div>
+
+        </section>
+
+        <!-- CONTACT -->
+
+        <section class="contact section-padding" id="contact">
+
+            <p class="eyebrow">04 / THE LAST BITE</p>
+
+            <h2>Let's keep<br><em>in touch.</em></h2>
+
+            <p>
+                Thanks for taking a look around my kitchen.
+                Have a question, want to connect, or just want
+                to talk about food? I'd love to hear from you.
+            </p>
+
+            <div class="contact-details">
+
+                <a href="mailto:jakadeny2004@gmail.com">
+                    ✉ Email: jakadeny2004@gmail.com
+                </a>
+
+                <a href="tel:+14326319796">
+                    ☎ Phone: (432) 631-9796
+                </a>
+
+            </div>
+
+            <a href="#home" class="button button-primary">
+                Back to the top ↑
+            </a>
+
+        </section>
+
     </main>
-    <footer></footer>
+
+    <!-- FOOTER AND CREATOR CREDIT -->
+
+    <footer class="site-footer">
+        <div>
+            <a href="#home" class="logo">THE KITCHEN <span>JOURNAL.</span></a>
+            <p>A personal collection of food, creativity, and good memories.</p>
+        </div>
+
+        <p>© 2026 Jakaden Young. All rights reserved.</p>
+
+        <p class="credit">
+            Designed and developed by Jakaden Young,
+            with HTML/CSS assistance from ChatGPT.
+        </p>
+    </footer>
+
+    <!-- ChatGPT-assisted scroll reveal interaction. -->
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll(
+            ".section-heading, .about-grid, .food-card, .process-content, .process-image, .contact"
+        ).forEach((element) => {
+            element.classList.add("reveal");
+            observer.observe(element);
+        });
+    </script>
+
 </body>
 </html>
